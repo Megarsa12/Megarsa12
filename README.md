@@ -1,4 +1,4 @@
-# Hi, I'm Megarsa Gerbaba Chewaka 👋
+# Hi, I'm Megarsa Gerbaba Chewaka 
 
 ### Information Technology Student | Aspiring Web Developer
 

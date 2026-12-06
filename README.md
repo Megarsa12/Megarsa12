@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Megarsa Gerbaba Chewaka 👋
 
-<!--
-**Megarsa12/Megarsa12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Information Technology Student | Aspiring Web Developer
 
-Here are some ideas to get you started:
+I am an IT student at Haramaya University, interested in web development, software development, and database management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+- HTML5
+- CSS3
+- JavaScript
+- Java
+- MySQL
+- Node.js and Express.js
+
+### 🚀 Projects
+**Citizen Complaint Management System (CCMS)**
+
+A web-based application developed for Shambu City Administration to support online citizen complaint submission and management.
+
+### 🌐 Connect With Me
+- **Portfolio:** https://megarsa12.github.io/megarsa-portfolio/
+- **GitHub:** https://github.com/Megarsa12
+- **LinkedIn:** https://www.linkedin.com/in/megarsa-gerbaba-chewaka/
+
+### 🎯 Career Goal
+Continuously learning, building practical projects, and growing as an IT professional.
